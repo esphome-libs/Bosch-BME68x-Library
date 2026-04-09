@@ -1,0 +1,3 @@
+description: Bosch Sensortec BME680 and BME688 sensor library
+version: 1.3.40408
+repository: https://github.com/boschsensortec/Bosch-BME68x-Library
